@@ -1,18 +1,13 @@
-# template
+# skills
 
-Where minds unite, dreams take flight
-
-## Features
-
-- Feature 1
-- Feature 2
-- Feature 3
+Claude Code skills shared across projects.
 
 ## Usage
 
+Run in the project that should get the skills:
+
 ```bash
-git clone https://github.com/uigleki/template.git
-cd template
+pnpx skills add uigleki/skills -a claude-code
 ```
 
 ## License
