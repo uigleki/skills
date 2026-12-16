@@ -32,5 +32,5 @@ Write `specs/<name>.md`, covering:
 
 Point to prototypes and reference code instead of describing them.
 
-Show the user the spec.
+Show the user the spec, leading with what they are most likely to change.
 Once they approve it, commit it to the default branch and push.
