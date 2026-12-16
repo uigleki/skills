@@ -1,0 +1,10 @@
+{
+  "name": "uigleki-skills",
+  "description": "Claude Code skills shared across projects.",
+  "author": {
+    "name": "uigleki",
+    "url": "https://github.com/uigleki"
+  },
+  "repository": "https://github.com/uigleki/skills",
+  "license": "AGPL-3.0-only"
+}

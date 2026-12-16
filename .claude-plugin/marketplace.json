@@ -1,0 +1,15 @@
+{
+  "name": "uigleki",
+  "description": "Claude Code skills shared across projects.",
+  "owner": {
+    "name": "uigleki",
+    "url": "https://github.com/uigleki"
+  },
+  "plugins": [
+    {
+      "name": "uigleki-skills",
+      "source": "./",
+      "description": "Claude Code skills shared across projects."
+    }
+  ]
+}
