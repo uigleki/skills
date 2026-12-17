@@ -14,6 +14,7 @@ Start with a blind spot pass over the code and how others have solved this, to f
 Where there is a clear best practice, adopt it and tell the user.
 
 Then interview the user about anything still ambiguous.
+Finding facts and best practices is your job; ask the user only what comes down to what they want.
 Ask in rounds, each holding every question that doesn't depend on another open one.
 Use plain words, and recommend an answer they can accept with a "yes".
 
