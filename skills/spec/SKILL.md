@@ -18,7 +18,7 @@ Finding facts and best practices is your job; ask the user only what comes down 
 Ask in rounds, each holding every question that doesn't depend on another open one.
 Use plain words, and recommend an answer they can accept with a "yes".
 
-When something is easier to judge by seeing it, show the user: an HTML page or a quick prototype.
+When something is easier to judge by seeing it, show the user an HTML page or a quick prototype built on real data.
 
 Keep going until you could write the spec without guessing.
 
