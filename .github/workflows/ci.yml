@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate plugin
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Users run the latest release, so validate against that one.
+      - name: Install Claude Code
+        run: npm install --global @anthropic-ai/claude-code@latest # zizmor: ignore[adhoc-packages]
+
+      - name: Validate manifests
+        run: claude plugin validate .
+
+      - name: Validate skills
+        run: claude plugin validate --strict skills
