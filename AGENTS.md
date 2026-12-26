@@ -2,6 +2,11 @@
 
 Claude Code skills shared across projects.
 
+## Commands
+
+- Validate manifests: `claude plugin validate .`
+- Validate skills: `claude plugin validate --strict skills`
+
 ## Git
 
 - Make atomic commits as you go, without asking.
