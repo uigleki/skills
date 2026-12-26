@@ -1,12 +1,12 @@
 ---
 name: spec
-description: Interview the user about what they want built, then write the spec a fresh session builds from. Use when the user asks for a spec, or wants to build something they haven't thought through yet.
+description: Interview the user about what they want built until nothing is left to guess, then agree on the spec to build from. Use when the user asks for a spec, or wants to build something they haven't thought through yet.
 ---
 
 # Spec
 
-The spec goes to a fresh session that can read the code but can't read the user's mind.
-Whatever it doesn't know about what they want, it will guess.
+Whoever builds this can read the code but can't read the user's mind.
+Whatever they don't know about what the user wants, they will guess.
 
 ## Find the unknowns
 
@@ -22,9 +22,9 @@ When something is easier to judge by seeing it, show the user an artifact or a q
 
 Keep going until you could write the spec without guessing.
 
-## Write the spec
+## Agree on the spec
 
-Write `specs/<name>.md`, covering:
+Show the user the spec, leading with what they are most likely to change:
 
 - **Goal**: what the user wants, and why.
 - **Decisions**: what the builder would otherwise have to guess about what the user wants.
@@ -33,5 +33,5 @@ Write `specs/<name>.md`, covering:
 
 Point to prototypes and reference code instead of describing them.
 
-Show the user the spec, leading with what they are most likely to change.
-Once they approve it, commit it to the default branch and push.
+Once they approve it, build from it.
+If another session will build it, commit it as `specs/<name>.md` instead.
